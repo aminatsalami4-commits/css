@@ -1,0 +1,42 @@
+.box{
+    width: 20rem;
+    height: 15rem;
+    background-color: forestgreen;
+    padding: 2rem;
+    margin: 3rem;
+} 
+
+.small {
+    width: 10rem;
+    height: 10rem;
+    background-color: hsl(24, 61%, 34%);
+    margin-top: 3rem;
+    padding: 1rem 2rem;
+    margin: auto;
+    border: 5px dotted rgba(219, 8, 8, 0.137);
+    border-radius: 15px;
+    outline: 10px solid;
+    box-shadow: 20px 20px 20px rgb(240, 236, 8), -20px -20px 20px red;
+}
+
+.note {
+    width: 15rem;
+    height: 30rem;
+    background-color: magenta;
+    margin: 3rem;
+    overflow: auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

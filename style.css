@@ -1,0 +1,48 @@
+{
+    font-family: "Bitcount Ink", system-ui;
+}
+body{
+    
+}
+   h1{
+     background-color: greenyellow;
+}
+
+.color {
+    width: 50vw;
+    height: 40vh;
+    background-color: rgba(70, 0, 33, 0.9);
+    margin: 2rem 0;
+    display: flex;
+}
+
+.child1 {
+    width: 20%;
+    height: 20%;
+    background-color: hsl(0, 100%, 50%);
+}
+
+.child2 {
+    width: 20%;
+    height: 20%;
+    background-color: hsl(110, 100%, 50%);
+}
+
+.child3 {
+    width: 20%;
+    height: 20%;
+    background-color: hsl(240, 100%, 50%);
+}
+
+.child4 {
+    width: 20%;
+    height: 20%;
+    background-color: hsl(190, 100%, 50%);
+}
+
+.child5 {
+    width: 20%;
+    height: 20%;
+    background-color: hsl(270, 100%, 50%);
+}
+
